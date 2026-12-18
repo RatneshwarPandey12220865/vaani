@@ -1,0 +1,24 @@
+{
+  "name": "vaani",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Multilingual (Hindi / English / Hinglish) AI voice agents for Indian small businesses: answers calls, books appointments, hands off to humans.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev -w @vaani/api",
+    "dev:worker": "npm run worker -w @vaani/api",
+    "dev:voice": "npm run dev -w @vaani/voice",
+    "dev:web": "npm run dev -w @vaani/web",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "db:generate": "npm run db:generate -w @vaani/core",
+    "db:migrate": "npm run db:migrate -w @vaani/core"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
